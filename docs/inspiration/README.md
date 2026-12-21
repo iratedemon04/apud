@@ -4,7 +4,7 @@
 very very dumb compared to alternatives like Koha — it needs to feel like a FREE
 EDITOR, not boxes that you fill out." This folder holds the reference. If the
 original screenshots exist as files, drop them here as aleph-1.png … aleph-5.png —
-Claude saw them in-chat 2026-07-28 but could not extract the files.)*
+they were seen 2026-07-28 but the files could not be extracted.)*
 
 ## The one that matters: screenshot 5 — the cataloguing editor (BRB10-192270)
 

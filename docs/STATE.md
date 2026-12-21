@@ -158,7 +158,7 @@
 - **GitHub (plan change 2026-07-27, supersedes "Module 12" timing):** remote is `https://github.com/iratedemon04/apud.git`; push the whole repo at EVERY module close (and this initial wiring push). Repo created by user.
 - **UI never displays dollar-sign subfield notation** (user decision): editor renders subfield codes as their own styled cells/boxes next to the text, Aleph-fashion; `$a` syntax lives only in .mrk files, never on screen. Applies from Module 6.
 - **.mrk is the only file format** (import/export/templates); .mrc cut — MarcEdit handles conversion externally.
-- Editor "spike" (throwaway UI prototype) proposed by Claude, REJECTED after discussion: user's option-value argument — core layers (Marc.Core/Apud.Data) are UI-independent, so a Module-6 UI surprise costs only thin-layer rework, not weeks; insurance not worth premium. Original 12-module sequence stands. Guiding frame: zero invention, 1960s solved problem, assembly not research; all durable logic lives below Apud.App.
+- Editor "spike" (throwaway UI prototype) proposed, REJECTED after discussion: user's option-value argument — core layers (Marc.Core/Apud.Data) are UI-independent, so a Module-6 UI surprise costs only thin-layer rework, not weeks; insurance not worth premium. Original 12-module sequence stands. Guiding frame: zero invention, 1960s solved problem, assembly not research; all durable logic lives below Apud.App.
 
 ## Next from user
 - **SEQUENCE (updated 2026-10-09): MainForm refactor CODE-COMPLETE → user's batch UI test (`docs/REFACTOR-TEST-CHECKLIST.md`), fix what it finds one commit per bug → DEFERRED triage (`docs/TRIAGE.md`) + NU1903 SSH.NET bump → `apud module 12 GO`.** (The 2026-08-06 line below put triage first; the user later chose refactor-first.)

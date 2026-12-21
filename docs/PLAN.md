@@ -167,7 +167,7 @@ His actual Aleph usage — these are the bindings that matter and are now the sh
 | **Ctrl+L** | Validate + **push to base** | assumed from "ctr for pushing" — flag to him if wrong |
 | **Ctrl+F4** | On a field: **validate it**; on a controlled heading (e.g. 650): popup of the AUT list **positioned alphabetically at that heading** — Enter links BOTH records (bib field ↔ aut record) | replaces F3-browse of the old proposal (Module 8) |
 
-Everything else "doesn't matter much" (his words) — remaining defaults are Claude's to choose sensibly, BUT the hard requirement is:
+Everything else "doesn't matter much" (his words) — remaining defaults are open, to be chosen sensibly, BUT the hard requirement is:
 
 **→ Hotkeys must be user-changeable (keymap.json). This is what actually matters to him. First-class feature, not an afterthought.**
 
