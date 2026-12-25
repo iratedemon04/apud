@@ -499,6 +499,17 @@ public class EditorDocumentTests
     [InlineData("spa-m.mrk", RecordKind.Bibliographic)]
     [InlineData("spa-s.mrk", RecordKind.Bibliographic)]
     [InlineData("spa-a.mrk", RecordKind.Bibliographic)]
+    [InlineData("spa-m-ficcion.mrk", RecordKind.Bibliographic)]
+    [InlineData("spa-m-traduccion.mrk", RecordKind.Bibliographic)]
+    [InlineData("spa-m-traduccion-ficcion.mrk", RecordKind.Bibliographic)]
+    [InlineData("spa-m-infantil-ficcion.mrk", RecordKind.Bibliographic)]
+    [InlineData("spa-m-infantil-no-ficcion.mrk", RecordKind.Bibliographic)]
+    [InlineData("eng-m.mrk", RecordKind.Bibliographic)]
+    [InlineData("eng-m-ficcion.mrk", RecordKind.Bibliographic)]
+    [InlineData("eng-m-traduccion-ficcion.mrk", RecordKind.Bibliographic)]
+    [InlineData("eng-a.mrk", RecordKind.Bibliographic)]
+    [InlineData("eng-a-capitulo.mrk", RecordKind.Bibliographic)]
+    [InlineData("spa-archivo.mrk", RecordKind.Bibliographic)]
     [InlineData("authority.mrk", RecordKind.Authority)]
     public void Shipped_templates_parse_with_sane_skeletons(string file, RecordKind kind)
     {
@@ -511,5 +522,11 @@ public class EditorDocumentTests
         Assert.Equal(24, record.Leader.Length);
         Assert.Equal(40, record.FieldsWithTag("008").Single().ControlData!.Length);
         Assert.Null(record.ControlNumber); // templates never carry a 001
+
+        // every coded position is pre-set to a real code: nothing for the cataloguer to fix
+        if (kind == RecordKind.Bibliographic)
+            Assert.DoesNotContain(
+                Marc.Core.Validation.RecordValidator.Validate(record, "BIB", new Marc.Core.Validation.ValidationProfile()),
+                f => f.Code is "fixed.code" or "008.length");
     }
 }
